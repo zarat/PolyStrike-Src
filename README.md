@@ -1,4 +1,4 @@
-# PolyStrike (End of Life)
+# PolyStrike 
 
 A simple P2P multiplayer shooter demo made with unity. 
 
